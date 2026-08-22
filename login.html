@@ -411,11 +411,19 @@ placeholder="Password">
 
 
 
-<button>
-
+<button onclick="goDashboard()">
 Sign In
-
 </button>
+
+<script>
+function goDashboard(){
+    document.body.style.opacity="0";
+
+    setTimeout(function(){
+        window.location.href="index.html";
+    },500);
+}
+</script>>
 
 
 
