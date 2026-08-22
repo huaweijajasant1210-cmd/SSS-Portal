@@ -458,5 +458,16 @@ grid-template-columns:1fr;
 
 }
 
+.logo-img{
 
+width:95px;
+height:95px;
+
+object-fit:contain;
+
+margin:auto;
+
+display:block;
+
+}
 }
