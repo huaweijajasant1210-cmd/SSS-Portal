@@ -470,4 +470,18 @@ margin:auto;
 display:block;
 
 }
+.left{
+
+width:65%;
+height:100vh;
+
+background-image:url("Screenshot_20260822_122946.jpg");
+
+background-size:cover;
+
+background-position:center;
+
+background-repeat:no-repeat;
+
+}
 }
