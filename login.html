@@ -15,24 +15,7 @@ box-sizing:border-box;
 font-family:"Segoe UI", Arial, sans-serif;
 }
 
-<script>
-function login(){
 
-    let username = document.getElementById("username").value;
-    let password = document.getElementById("password").value;
-
-    if(username !== "" && password !== ""){
-
-        window.location.href = "member.html";
-
-    }else{
-
-        alert("Please enter User ID and Password");
-
-    }
-
-}
-</script>
 body{
 
 margin:0;
@@ -406,11 +389,11 @@ Sign-in to your account.
 
 
 
- 
+
 <input 
-type="text" 
-id="username" 
+class="input"
 placeholder="User ID">
+
 
 
 <div class="forgot">
@@ -422,14 +405,15 @@ Forgot Password?
 
 
 <input 
-type="password" 
-id="password" 
+class="input"
+type="password"
 placeholder="Password">
+
 
 
 <button>
 
-<button onclick="login()">Sign In</button>
+Sign In
 
 </button>
 
